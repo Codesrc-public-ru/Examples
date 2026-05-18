@@ -1,0 +1,12 @@
+<!-- res/xml/network_security_config.xml -->
+<network-security-config>
+	<domain-config>
+    	<domain includeSubdomains="true">api.myapp.com</domain>
+    	<pin-set expiration="2026-01-01">
+        	<!-- Primary pin: SHA-256 публичного ключа сертификата -->
+        	<pin digest="SHA-256">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</pin>
+        	<!-- Backup pin: для ротации сертификата -->
+        	<pin digest="SHA-256">BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=</pin>
+    	</pin-set>
+	</domain-config>
+</network-security-config>
