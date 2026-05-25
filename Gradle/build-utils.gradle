@@ -1,0 +1,18 @@
+// 1. Чтение локального JSON-файла конфигурации
+val config = file("config.json").readText()
+val version = JSONObject(config).getString("version")
+
+// 2. Сетевой запрос версии из внешнего API
+val response = URL("https://my-api/version").readText()
+
+// 3. Итерация по задачам всех подпроектов
+subprojects {
+    tasks.forEach {
+        println(it.name)
+    }
+}
+
+// 4. Выполнение внешней CLI-команды через блок exec
+exec {
+    commandLine("git", "rev-parse", "--short", "HEAD")
+}

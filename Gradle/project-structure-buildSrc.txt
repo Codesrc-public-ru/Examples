@@ -1,0 +1,4 @@
+project/
+├── buildSrc/
+│   ├── build.gradle.kts
+│   └── src/main/kotlin/MyPlugin.kt

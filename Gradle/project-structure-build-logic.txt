@@ -1,0 +1,10 @@
+project-root/
+├── app/
+├── core/
+├── settings.gradle
+├── build.gradle
+└── build-logic/            <- отдельный Gradle build
+    ├── settings.gradle
+    ├── build.gradle.kts
+    └── src/main/kotlin/
+        └── AndroidConventionPlugin.kt
