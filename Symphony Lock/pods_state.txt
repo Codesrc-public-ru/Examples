@@ -1,0 +1,3 @@
+Pod A хранит token_v2
+Pod B хранит token_v1
+Pod C вообще не имеет токена

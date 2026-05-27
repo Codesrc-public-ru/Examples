@@ -1,0 +1,10 @@
+framework:
+    cache:
+        pools:
+            local_cache:
+                adapter: cache.adapter.memcached
+                provider: 'memcached://localhost'
+
+            cluster_cache:
+                adapter: cache.adapter.memcached
+                provider: 'memcached://memcached-cluster'
